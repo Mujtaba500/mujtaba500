@@ -2,7 +2,7 @@
 
 👋 Hi, Mujtaba Here.
 
-A full stack Software engineer from pakistan specializing in backend
+A backend software engineer working in the healthcare industry. Currently learning systems engineering.
 
 <div align="center">
   
