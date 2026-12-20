@@ -1,6 +1,6 @@
 
 
-A backend software engineer working in the healthcare industry. Currently learning systems engineering.
+Backend software engineer working in the healthcare industry. Currently learning systems engineering.
 
 <div align="center">
   
